@@ -1,12 +1,3 @@
-"""
-Production-grade operational layer for managing spiders on Scrapy Cloud.
-
-Uses official Scrapy Cloud HTTP API:
-- run.json — schedule one-off jobs
-- jobs/list.json — list jobs
-- storage.zyte.com/items/{job_id} — fetch scraped items
-"""
-
 import json
 import os
 import random

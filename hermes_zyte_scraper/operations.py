@@ -5,13 +5,11 @@ import subprocess
 import time
 from pathlib import Path
 from typing import Any
-
 import requests
 import requests.auth
 
 
 class ScrapyCloudError(Exception):
-    """Base exception for Scrapy Cloud operational errors."""
 
 
 class ScrapyCloudClient:

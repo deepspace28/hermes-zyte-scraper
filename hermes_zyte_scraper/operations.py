@@ -13,7 +13,6 @@ class ScrapyCloudError(Exception):
 
 
 class ScrapyCloudClient:
-    """Client for Scrapy Cloud deploy, schedule, list jobs, and fetch results."""
 
     API_BASE = "https://app.zyte.com/api"
     STORAGE_BASE = "https://storage.zyte.com"
